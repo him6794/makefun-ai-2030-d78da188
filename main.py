@@ -11,8 +11,8 @@ import sys
 
 MAX_CHARS = 280
 
-_HEAD = "No \u2014 the AI will run on someone's data center, "
-_TAIL = "and whoever owns the power bill still makes the calls."
+_HEAD = "No \u2014 by 2030 AI will do the work, but whoever pays the electricity "
+_TAIL = "will still make the calls."
 
 
 def resolve_output_file() -> str:
